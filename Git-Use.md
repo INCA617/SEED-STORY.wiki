@@ -4,7 +4,7 @@
   * /.git/폴더 생성 < git에 대한 기본적 내용을 저장하는 폴더를 생성한다.(commit, log등등)
  * git status
   *  .git파일의 상태
- * git add 
+ * git add 파일.확장자
   * .git 폴더에 파일내역을 저장(내용, 시간) commit을 하기전 간단하게 내역을 지정하는 형태?
  * git commit (-m "파일이름")
   * "파일이름"을 commit함, ():이름저장 -m 메세지 저장
