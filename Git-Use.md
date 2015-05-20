@@ -1,5 +1,5 @@
 [[TableOfContents]]
-= 5월 20일 =
+== 5월 20일 ==
  * git init = Initializing
   * /.git/폴더 생성 < git에 대한 기본적 내용을 저장하는 폴더를 생성한다.(commit, log등등)
  * git status
